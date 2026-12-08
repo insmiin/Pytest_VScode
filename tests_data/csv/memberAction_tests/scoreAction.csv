@@ -144,7 +144,7 @@ ISBBR - Real Basketball
 1H ART - Real Soccer
 FT ART - Real Soccer",,,gbmock_t3442n016,3442,MBR - Real Soccer,30,yes,,,,,,,
 ,,,gbmock_t3442n016,3442,MBR - Real Basketball,50,yes,,,,,,,
-,scn#2_tc#3a_merch,1,gbmock_t3442mer003,3442,EGON,50,yes,"byUser:no
+,scn#2_tc#3a_merch,,gbmock_t3442mer003,3442,EGON,50,yes,"byUser:no
 memberSettingProfileID:12
 spreadGroupID:1
 RealSocBD:
@@ -309,7 +309,7 @@ memberCategoryID:
 isAdvised:
 memberProfileGroupID:
 isManualRevised:",,,,,,3
-,scn#2_tc#3d_merch,,gbmock_t3442mer033,3442,EGON,50,yes,"byUser:no
+,scn#2_tc#3d_merch,10,gbmock_t3442mer033,3442,EGON,50,yes,"byUser:no
 memberSettingProfileID:12
 spreadGroupID:1
 RealSocBD:
@@ -330,7 +330,7 @@ memberCategoryID:5
 isAdvised:0
 memberProfileGroupID:
 isManualRevised:0",,,,,1
-,,,gbmock_t3442mer033,3442,TWM - Real Basketball,50,yes,"byUser:no
+,,11,gbmock_t3442mer033,3442,TWM - Real Basketball,50,yes,"byUser:no
 memberSettingProfileID:16
 spreadGroupID:5
 RealSocBD:
@@ -361,7 +361,7 @@ memberCategoryID:
 isAdvised:
 memberProfileGroupID:
 isManualRevised:",,,,2
-,,,gbmock_t3442mer033,3442,TWM - Real Basketball,50,yes,"byUser:yes
+,,12,gbmock_t3442mer033,3442,TWM - Real Basketball,50,yes,"byUser:yes
 memberSettingProfileID:8
 spreadGroupID:7
 RealSocBD:8
@@ -372,7 +372,7 @@ memberCategoryID:
 isAdvised:
 memberProfileGroupID:
 isManualRevised:",,,,,,3
-,scn#2_tc#3e_merch,,gbmock_t3442mer024,3442,EGON,50,yes,"byUser:no
+,scn#2_tc#3e_merch,13,gbmock_t3442mer024,3442,EGON,50,yes,"byUser:no
 memberSettingProfileID:12
 spreadGroupID:1
 RealSocBD:
@@ -393,8 +393,8 @@ memberCategoryID:5
 isAdvised:0
 memberProfileGroupID:
 isManualRevised:0",,,,,
-,,,gbmock_t3442mer024,3442,TWM - Real Basketball,50,yes,,,,,,,
-,,,gbmock_t3442mer024,3442,MBR - Real Basketball,50,yes,"byUser:no
+,,14,gbmock_t3442mer024,3442,TWM - Real Basketball,50,yes,,,,,,,
+,,15,gbmock_t3442mer024,3442,MBR - Real Basketball,50,yes,"byUser:no
 memberSettingProfileID:5
 spreadGroupID:1
 RealSocBD:

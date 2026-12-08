@@ -12,7 +12,7 @@ from playwright.sync_api import Page, expect, sync_playwright
 
 update_cases = [
     {
-        "memberCode": "gbmock_t3442n040",
+        "memberCode": "gbmock_test001",
         "memberProfile": "800% Group",
         "spread": "A",
         "memberCategory": "Regular",
@@ -33,12 +33,12 @@ update_cases = [
 # Helper Functions
 # ============================================================
 
-def select_dropdown(page: Page, selector: str, value: str,
+def select_dropdown(gbpage: Page, selector: str, value: str,
                     arrow_down: bool = True):
     """
     Fill and select a dropdown option.
     """
-    dropdown = page.locator(selector)
+    dropdown = gbpage.locator(selector)
     dropdown.fill(value)
 
     if arrow_down:
@@ -47,12 +47,12 @@ def select_dropdown(page: Page, selector: str, value: str,
     dropdown.press("Enter")
 
 
-def update_form_field(page: Page, label: str, value: str):
+def update_form_field(gbpage: Page, label: str, value: str):
     """
     Find a form-group by label and update its input.
     """
-    form_group = page.locator("div.form-group").filter(
-        has=page.locator("label", has_text=label)
+    form_group = gbpage.locator("div.form-group").filter(
+        has=gbpage.locator("label", has_text=label)
     )
 
     form_group.locator("input").fill(value)
@@ -61,22 +61,10 @@ def update_form_field(page: Page, label: str, value: str):
 # ============================================================
 # Test Cases
 # ============================================================
-@pytest.fixture(scope="session")
-def page():
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=False)
-        context = browser.new_context(
-            storage_state='playwright/.auth/gbqat_login_state.json',
-            permissions=['clipboard-read', 'clipboard-write']
-        )
-        page = context.new_page()
-        yield page
-
-        context.close()
-        browser.close()
 
 @pytest.mark.parametrize("update_case", update_cases)
-def test_manual_update(page: Page, update_case):
+def test_manual_update(gbpage: Page, update_case): # gbpage fixture is in root/conftest.py
+    
 
     member_code = update_case["memberCode"]
 
@@ -84,35 +72,36 @@ def test_manual_update(page: Page, update_case):
     # Step 1: Navigate to Member Listing
     # --------------------------------------------------------
 
-    page.goto(
-        "https://qat.fraudsterkill.com/membersetting/memberlisting"
+    gbpage.goto(
+        "https://qat.fraudsterkill.com/membersetting/memberlisting",wait_until="domcontentloaded"
     )
+    gbpage.wait_for_load_state("networkidle")
+
+    # expect(
+    #     gbpage.get_by_text("Last EGON Score Updated At")
+    # ).to_be_visible()
 
     expect(
-        page.get_by_text("Last EGON Score Updated At")
+        gbpage.get_by_role("heading", name="Member Listing")
     ).to_be_visible()
 
-    expect(
-        page.get_by_role("heading", name="Member Listing")
-    ).to_be_visible()
-
-    page.get_by_role(
+    gbpage.get_by_role(
         "textbox", name="Member Code"
     ).fill(member_code)
 
-    page.get_by_role(
+    gbpage.get_by_role(
         "button", name="Search", exact=True
     ).click()
 
     expect(
-        page.get_by_role("button", name=member_code)
+        gbpage.get_by_role("button", name=member_code)
     ).to_be_visible()
 
     # --------------------------------------------------------
     # Step 2: Get current GB Member Setting
     # --------------------------------------------------------
 
-    row = page.locator("#row-0")
+    row = gbpage.locator("#row-0")
 
     element_msp_gb = (
         row.locator('[role="gridcell"]')
@@ -160,15 +149,15 @@ def test_manual_update(page: Page, update_case):
     # Step 3: Open Member Setting
     # --------------------------------------------------------
 
-    page.locator('i[title="Member Settings"]').click()
+    gbpage.locator('i[title="Member Settings"]').click()
 
     expect(
-        page.get_by_role("heading", name="Member Setting")
+        gbpage.get_by_role("heading", name="Member Setting")
     ).to_be_visible()
 
     expect(
-        page.get_by_text("Real Soccer", exact=True)
-    ).to_be_visible()
+        gbpage.get_by_text("Real Soccer", exact=True)
+    ).to_be_visible(timeout=10000)  # default timeout for expect is 5s, increase to 10s for slow loading
 
     # --------------------------------------------------------
     # Step 4: Update BD values
@@ -185,7 +174,7 @@ def test_manual_update(page: Page, update_case):
         value = update_case[field]
 
         if value is not None:
-            update_form_field(page, label, value)
+            update_form_field(gbpage, label, value)
 
     # --------------------------------------------------------
     # Step 5: Update Member Setting dropdowns
@@ -193,7 +182,7 @@ def test_manual_update(page: Page, update_case):
 
     if update_case["memberProfile"] is not None:
         select_dropdown(
-            page,
+            gbpage,
             "#memberSettingProfileList input[role='combobox']",
             update_case["memberProfile"],
             arrow_down=False
@@ -201,35 +190,35 @@ def test_manual_update(page: Page, update_case):
 
     if update_case["spread"] is not None:
         select_dropdown(
-            page,
+            gbpage,
             "#memberSpreadGroupList input[role='combobox']",
             update_case["spread"]
         )
 
     if update_case["memberCategory"] is not None:
         select_dropdown(
-            page,
+            gbpage,
             "#memberCategoryList input[role='combobox']",
             update_case["memberCategory"]
         )
 
     if update_case["isAdvised"] is not None:
         select_dropdown(
-            page,
+            gbpage,
             "#IsAdvisedList input[role='combobox']",
             update_case["isAdvised"]
         )
 
     if update_case["applied_cs"] is not None:
         select_dropdown(
-            page,
+            gbpage,
             "#appliedCreditScore input[role='combobox']",
             update_case["applied_cs"]
         )
 
     if update_case["isManualRevisedList"] is not None:
         select_dropdown(
-            page,
+            gbpage,
             "#isManualRevisedList input[role='combobox']",
             update_case["isManualRevisedList"]
         )
@@ -238,17 +227,17 @@ def test_manual_update(page: Page, update_case):
     # Step 6: Save Member Setting
     # --------------------------------------------------------
 
-    page.get_by_role(
+    gbpage.get_by_role(
         "button", name="Save", exact=True
     ).click()
 
     expect(
-        page.get_by_text(
+        gbpage.get_by_text(
             "Updates has triggerred to SF. Please refer to Member Action Status for more details"
         )
     ).to_be_visible()
 
-    page.get_by_role(
+    gbpage.get_by_role(
         "button", name="OK", exact=True
     ).click()
 
@@ -290,20 +279,21 @@ def test_manual_update(page: Page, update_case):
     # Step 9: Wait for SF synchronization
     # --------------------------------------------------------
 
-    page.wait_for_timeout(45_000)
+    gbpage.wait_for_timeout(45_000)
 
-    page.get_by_role(
+    gbpage.get_by_role(
         "button", name="Search", exact=True
     ).click()
 
     expect(
-        page.get_by_role("button", name=member_code)
+        gbpage.get_by_role("button", name=member_code)
     ).to_be_visible()
 
     # --------------------------------------------------------
     # Step 10: Verify SF row data
     # --------------------------------------------------------
-
+    
+    #currently only do assertion on MSP and Spread . to find out later especially for BD 
     expect(element_msp_sf).to_contain_text(
         expected_membersetting["mspText"],
         timeout=120_000

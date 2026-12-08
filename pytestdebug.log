@@ -1,0 +1,1070 @@
+versions pytest-9.1.1, python-3.13.15.final.0
+invocation_dir=C:\Users\lim.miin\PycharmProjects\myVScodePython
+cwd=C:\Users\lim.miin\PycharmProjects\myVScodePython
+args=('tests\\ui_tests\\test_MPA.py', '-vs', '--tb=short', '--html=api_report.html', '--self-contained-html', '--debug')
+
+  pytest_cmdline_main [hook]
+      config: <_pytest.config.Config object at 0x000001B8E1927B60>
+    pytest_plugin_registered [hook]
+        plugin: <Session  exitstatus='<UNSET>' testsfailed=0 testscollected=0>
+        plugin_name: session
+        manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+    finish pytest_plugin_registered --> [] [hook]
+    pytest_configure [hook]
+        config: <_pytest.config.Config object at 0x000001B8E1927B60>
+    early skip of rewriting module: importlib.metadata._adapters [assertion]
+    early skip of rewriting module: importlib.metadata._text [assertion]
+      pytest_metadata [hook]
+          metadata: {'Python': '3.13.15', 'Platform': 'Windows-11-10.0.26200-SP0', 'Packages': {'pytest': '9.1.1', 'pluggy': '1.6.0'}, 'Plugins': {'html': '4.2.0', 'metadata': '3.1.1'}, 'JAVA_HOME': 'C:\\Program Files\\Eclipse Adoptium\\jre-8.0.452.9-hotspot\\'}
+          config: <_pytest.config.Config object at 0x000001B8E1927B60>
+      finish pytest_metadata --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.LFPlugin object at 0x000001B8E5198C20>
+          plugin_name: lfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.NFPlugin object at 0x000001B8E5198AD0>
+          plugin_name: nfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <pytest_html.selfcontained_report.SelfContainedReport object at 0x000001B8E51997F0>
+          plugin_name: 1893629270000
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+    early skip of rewriting module: faulthandler [assertion]
+      pytest_plugin_registered [hook]
+          plugin: <class '_pytest.legacypath.LegacyTmpdirPlugin'>
+          plugin_name: legacypath-tmpdir
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+    early skip of rewriting module: pdb [assertion]
+    early skip of rewriting module: cmd [assertion]
+    early skip of rewriting module: code [assertion]
+    early skip of rewriting module: codeop [assertion]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+          plugin_name: 1893553500048
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.config.Config object at 0x000001B8E1927B60>
+          plugin_name: pytestconfig
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.mark' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\mark\\__init__.py'>
+          plugin_name: mark
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.main' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\main.py'>
+          plugin_name: main
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.runner' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\runner.py'>
+          plugin_name: runner
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.fixtures' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\fixtures.py'>
+          plugin_name: fixtures
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.helpconfig' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\helpconfig.py'>
+          plugin_name: helpconfig
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.python' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\python.py'>
+          plugin_name: python
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.terminal' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\terminal.py'>
+          plugin_name: terminal
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.debugging' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\debugging.py'>
+          plugin_name: debugging
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.unittest' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\unittest.py'>
+          plugin_name: unittest
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.capture' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\capture.py'>
+          plugin_name: capture
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.skipping' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\skipping.py'>
+          plugin_name: skipping
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.legacypath' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\legacypath.py'>
+          plugin_name: legacypath
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.tmpdir' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\tmpdir.py'>
+          plugin_name: tmpdir
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.monkeypatch' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\monkeypatch.py'>
+          plugin_name: monkeypatch
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.recwarn' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\recwarn.py'>
+          plugin_name: recwarn
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.pastebin' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\pastebin.py'>
+          plugin_name: pastebin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.assertion' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\assertion\\__init__.py'>
+          plugin_name: assertion
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.junitxml' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\junitxml.py'>
+          plugin_name: junitxml
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.doctest' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\doctest.py'>
+          plugin_name: doctest
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.cacheprovider' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\cacheprovider.py'>
+          plugin_name: cacheprovider
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.setuponly' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\setuponly.py'>
+          plugin_name: setuponly
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.setupplan' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\setupplan.py'>
+          plugin_name: setupplan
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.stepwise' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\stepwise.py'>
+          plugin_name: stepwise
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.unraisableexception' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\unraisableexception.py'>
+          plugin_name: unraisableexception
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.threadexception' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\threadexception.py'>
+          plugin_name: threadexception
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.warnings' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\warnings.py'>
+          plugin_name: warnings
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.logging' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\logging.py'>
+          plugin_name: logging
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.reports' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\reports.py'>
+          plugin_name: reports
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.faulthandler' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\faulthandler.py'>
+          plugin_name: faulthandler
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.subtests' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\subtests.py'>
+          plugin_name: subtests
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module 'pytest_html.plugin' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\pytest_html\\plugin.py'>
+          plugin_name: html
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module 'pytest_html.fixtures' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\pytest_html\\fixtures.py'>
+          plugin_name: html_fixtures
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module 'pytest_metadata.plugin' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\pytest_metadata\\plugin.py'>
+          plugin_name: metadata
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <CaptureManager _method='no' _global_capturing=<MultiCapture out=None err=None in_=None _state='suspended' _in_suspended=False> _capture_fixture=None>
+          plugin_name: capturemanager
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module 'tests.conftest' from 'C:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\tests\\conftest.py'>
+          plugin_name: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\conftest.py
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+          plugin_name: session
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.LFPlugin object at 0x000001B8E5198C20>
+          plugin_name: lfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.NFPlugin object at 0x000001B8E5198AD0>
+          plugin_name: nfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <pytest_html.selfcontained_report.SelfContainedReport object at 0x000001B8E51997F0>
+          plugin_name: 1893629270000
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <class '_pytest.legacypath.LegacyTmpdirPlugin'>
+          plugin_name: legacypath-tmpdir
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.terminal.TerminalReporter object at 0x000001B8E519A120>
+          plugin_name: terminalreporter
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+    matched marked file '_pytest.terminalprogress' (from '_pytest.terminalprogress') [assertion]
+    find_module called for: _pytest.terminalprogress [assertion]
+    found cached rewritten pyc for c:\Users\lim.miin\PycharmProjects\myVScodePython\.venv\Lib\site-packages\_pytest\terminalprogress.py [assertion]
+      pytest_configure [hook]
+          config: <_pytest.config.Config object at 0x000001B8E1927B60>
+        pytest_plugin_registered [hook]
+            plugin: <_pytest.terminal.TerminalProgressPlugin object at 0x000001B8E3EAD7F0>
+            plugin_name: terminalprogress-plugin
+            manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+        finish pytest_plugin_registered --> [] [hook]
+      finish pytest_configure --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.terminalprogress' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\terminalprogress.py'>
+          plugin_name: terminalprogress
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.logging.LoggingPlugin object at 0x000001B8E519B380>
+          plugin_name: logging-plugin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+    finish pytest_configure --> [] [hook]
+    pytest_sessionstart [hook]
+        session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+          plugin_name: 1893553500048
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.config.Config object at 0x000001B8E1927B60>
+          plugin_name: pytestconfig
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.mark' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\mark\\__init__.py'>
+          plugin_name: mark
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.main' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\main.py'>
+          plugin_name: main
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.runner' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\runner.py'>
+          plugin_name: runner
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.fixtures' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\fixtures.py'>
+          plugin_name: fixtures
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.helpconfig' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\helpconfig.py'>
+          plugin_name: helpconfig
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.python' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\python.py'>
+          plugin_name: python
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.terminal' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\terminal.py'>
+          plugin_name: terminal
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.debugging' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\debugging.py'>
+          plugin_name: debugging
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.unittest' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\unittest.py'>
+          plugin_name: unittest
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.capture' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\capture.py'>
+          plugin_name: capture
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.skipping' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\skipping.py'>
+          plugin_name: skipping
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.legacypath' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\legacypath.py'>
+          plugin_name: legacypath
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.tmpdir' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\tmpdir.py'>
+          plugin_name: tmpdir
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.monkeypatch' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\monkeypatch.py'>
+          plugin_name: monkeypatch
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.recwarn' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\recwarn.py'>
+          plugin_name: recwarn
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.pastebin' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\pastebin.py'>
+          plugin_name: pastebin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.assertion' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\assertion\\__init__.py'>
+          plugin_name: assertion
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.junitxml' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\junitxml.py'>
+          plugin_name: junitxml
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.doctest' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\doctest.py'>
+          plugin_name: doctest
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.cacheprovider' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\cacheprovider.py'>
+          plugin_name: cacheprovider
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.setuponly' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\setuponly.py'>
+          plugin_name: setuponly
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.setupplan' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\setupplan.py'>
+          plugin_name: setupplan
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.stepwise' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\stepwise.py'>
+          plugin_name: stepwise
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.unraisableexception' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\unraisableexception.py'>
+          plugin_name: unraisableexception
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.threadexception' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\threadexception.py'>
+          plugin_name: threadexception
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.warnings' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\warnings.py'>
+          plugin_name: warnings
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.logging' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\logging.py'>
+          plugin_name: logging
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.reports' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\reports.py'>
+          plugin_name: reports
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.faulthandler' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\faulthandler.py'>
+          plugin_name: faulthandler
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.subtests' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\subtests.py'>
+          plugin_name: subtests
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module 'pytest_html.plugin' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\pytest_html\\plugin.py'>
+          plugin_name: html
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module 'pytest_html.fixtures' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\pytest_html\\fixtures.py'>
+          plugin_name: html_fixtures
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module 'pytest_metadata.plugin' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\pytest_metadata\\plugin.py'>
+          plugin_name: metadata
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <CaptureManager _method='no' _global_capturing=<MultiCapture out=None err=None in_=None _state='suspended' _in_suspended=False> _capture_fixture=None>
+          plugin_name: capturemanager
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module 'tests.conftest' from 'C:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\tests\\conftest.py'>
+          plugin_name: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\conftest.py
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+          plugin_name: session
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.LFPlugin object at 0x000001B8E5198C20>
+          plugin_name: lfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.NFPlugin object at 0x000001B8E5198AD0>
+          plugin_name: nfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <pytest_html.selfcontained_report.SelfContainedReport object at 0x000001B8E51997F0>
+          plugin_name: 1893629270000
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <class '_pytest.legacypath.LegacyTmpdirPlugin'>
+          plugin_name: legacypath-tmpdir
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.terminal.TerminalReporter object at 0x000001B8E519A120>
+          plugin_name: terminalreporter
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.terminal.TerminalProgressPlugin object at 0x000001B8E3EAD7F0>
+          plugin_name: terminalprogress-plugin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.terminalprogress' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\terminalprogress.py'>
+          plugin_name: terminalprogress
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.logging.LoggingPlugin object at 0x000001B8E519B380>
+          plugin_name: logging-plugin
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.fixtures.FixtureManager object at 0x000001B8E519BCB0>
+          plugin_name: funcmanage
+          manager: <_pytest.config.PytestPluginManager object at 0x000001B8E0956F90>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_html_report_title [hook]
+          report: <pytest_html.report_data.ReportData object at 0x000001B8E51996A0>
+      finish pytest_html_report_title --> [] [hook]
+      pytest_html_results_table_header [hook]
+          cells: ['<th class="sortable" data-column-type="result">Result</th>', '<th class="sortable" data-column-type="testId">Test</th>', '<th class="sortable" data-column-type="duration">Duration</th>', '<th>Links</th>']
+      finish pytest_html_results_table_header --> [] [hook]
+      pytest_report_header [hook]
+          config: <_pytest.config.Config object at 0x000001B8E1927B60>
+          start_path: C:\Users\lim.miin\PycharmProjects\myVScodePython
+      finish pytest_report_header --> [['rootdir: C:\\Users\\lim.miin\\PycharmProjects\\myVScodePython', 'plugins: html-4.2.0, metadata-3.1.1'], "metadata: {'Python': '3.13.15', 'Platform': 'Windows-11-10.0.26200-SP0', 'Packages': {'pytest': '9.1.1', 'pluggy': '1.6.0'}, 'Plugins': {'html': '4.2.0', 'metadata': '3.1.1'}, 'JAVA_HOME': 'C:\\\\Program Files\\\\Eclipse Adoptium\\\\jre-8.0.452.9-hotspot\\\\'}", 'cachedir: .pytest_cache', ['using: pytest-9.1.1', 'registered third-party plugins:', '  pytest-html-4.2.0 at c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\pytest_html\\plugin.py', '  pytest-html-4.2.0 at c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\pytest_html\\fixtures.py', '  pytest-metadata-3.1.1 at c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\pytest_metadata\\plugin.py']] [hook]
+    finish pytest_sessionstart --> [] [hook]
+    pytest_collection [hook]
+        session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+    perform_collect <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0> ['tests\\ui_tests\\test_MPA.py'] [collection]
+        pytest_collectstart [hook]
+            collector: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+        finish pytest_collectstart --> [] [hook]
+        pytest_make_collect_report [hook]
+            collector: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+        processing argument CollectionArgument(path=WindowsPath('C:/Users/lim.miin/PycharmProjects/myVScodePython/tests/ui_tests/test_MPA.py'), parts=[], parametrization=None, module_name=None, original_index=0) [collection]
+            pytest_collect_directory [hook]
+                path: C:\Users\lim.miin\PycharmProjects\myVScodePython
+                parent: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+            finish pytest_collect_directory --> <Dir myVScodePython> [hook]
+            pytest_collectstart [hook]
+                collector: <Dir myVScodePython>
+            finish pytest_collectstart --> [] [hook]
+            pytest_make_collect_report [hook]
+                collector: <Dir myVScodePython>
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\.env
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\.env
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\.git
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> True [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\.gitignore
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\.gitignore
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\.idea
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> True [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\.pytest_cache
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> True [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\.venv
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> True [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\__pycache__
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> True [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\api_report.html
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\api_report.html
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\api_test.log
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\api_test.log
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\assets
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\assets
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_directory --> <Dir assets> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\chrome-profile
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\chrome-profile
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_directory --> <Dir chrome-profile> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\cloudsql-error-reset_mem_GbRuleHits_Mysql_msp.sql.png
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\cloudsql-error-reset_mem_GbRuleHits_Mysql_msp.sql.png
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\cloudsql-error.png
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\cloudsql-error.png
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\cloudsql-login-error.png
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\cloudsql-login-error.png
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\memberAction_test.log
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\memberAction_test.log
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\mytestcode.py
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\mytestcode.py
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\mytestcode3.py
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\mytestcode3.py
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\mytestcode4.py
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\mytestcode4.py
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\mytsetcode2.py
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\mytsetcode2.py
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\notes.txt
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\notes.txt
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\obsolete_py
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\obsolete_py
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_directory --> <Dir obsolete_py> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\pages
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\pages
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_directory --> <Dir pages> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\playwright
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\playwright
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_directory --> <Dir playwright> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\pytest.ini.py
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\pytest.ini.py
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\pytestdebug.log
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\pytestdebug.log
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\report
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\report
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_directory --> <Dir report> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\requirements.txt
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\requirements.txt
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\sample_code
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\sample_code
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_directory --> <Dir sample_code> [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_directory --> <Package tests> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests_data
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests_data
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_directory --> <Dir tests_data> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\utils
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\utils
+                  parent: <Dir myVScodePython>
+              finish pytest_collect_directory --> <Dir utils> [hook]
+            finish pytest_make_collect_report --> <CollectReport '.' lenresult=10 outcome='passed'> [hook]
+            pytest_collectstart [hook]
+                collector: <Package tests>
+            finish pytest_collectstart --> [] [hook]
+            pytest_make_collect_report [hook]
+                collector: <Package tests>
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\__init__.py
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\__init__.py
+                  parent: <Package tests>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\API_tests
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\API_tests
+                  parent: <Package tests>
+              finish pytest_collect_directory --> <Package API_tests> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\__pycache__
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> True [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\conftest.py
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\conftest.py
+                  parent: <Package tests>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\memberAction_tests
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\memberAction_tests
+                  parent: <Package tests>
+              finish pytest_collect_directory --> <Package memberAction_tests> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\myConstants.py
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\myConstants.py
+                  parent: <Package tests>
+              finish pytest_collect_file --> [] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\report_tests
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\report_tests
+                  parent: <Package tests>
+              finish pytest_collect_directory --> <Dir report_tests> [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\ui_tests
+                  parent: <Package tests>
+              finish pytest_collect_directory --> <Dir ui_tests> [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\utils
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_directory [hook]
+                  path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\utils
+                  parent: <Package tests>
+              finish pytest_collect_directory --> <Package utils> [hook]
+            finish pytest_make_collect_report --> <CollectReport 'tests' lenresult=5 outcome='passed'> [hook]
+            pytest_collectstart [hook]
+                collector: <Dir ui_tests>
+            finish pytest_collectstart --> [] [hook]
+            pytest_make_collect_report [hook]
+                collector: <Dir ui_tests>
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\ui_tests\__pycache__
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> True [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\ui_tests\test_MPA.py
+                  parent: <Dir ui_tests>
+                pytest_pycollect_makemodule [hook]
+                    module_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\ui_tests\test_MPA.py
+                    parent: <Dir ui_tests>
+                finish pytest_pycollect_makemodule --> <Module test_MPA.py> [hook]
+              finish pytest_collect_file --> [<Module test_MPA.py>] [hook]
+              pytest_ignore_collect [hook]
+                  collection_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\ui_tests\test_memberlisting_update.py
+                  config: <_pytest.config.Config object at 0x000001B8E1927B60>
+              finish pytest_ignore_collect --> None [hook]
+              pytest_collect_file [hook]
+                  file_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\ui_tests\test_memberlisting_update.py
+                  parent: <Dir ui_tests>
+                pytest_pycollect_makemodule [hook]
+                    module_path: C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\ui_tests\test_memberlisting_update.py
+                    parent: <Dir ui_tests>
+                finish pytest_pycollect_makemodule --> <Module test_memberlisting_update.py> [hook]
+              finish pytest_collect_file --> [<Module test_memberlisting_update.py>] [hook]
+            finish pytest_make_collect_report --> <CollectReport 'tests/ui_tests' lenresult=2 outcome='passed'> [hook]
+        finish pytest_make_collect_report --> <CollectReport '' lenresult=1 outcome='passed'> [hook]
+        pytest_collectreport [hook]
+            report: <CollectReport '' lenresult=1 outcome='passed'>
+        finish pytest_collectreport --> [] [hook]
+    genitems <Module test_MPA.py> [collection]
+      pytest_collectstart [hook]
+          collector: <Module test_MPA.py>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Module test_MPA.py>
+      find_module called for: test_MPA [assertion]
+      matched test file (was specified on cmdline): 'C:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\tests\\ui_tests\\test_MPA.py' [assertion]
+      _read_pyc(C:\Users\lim.miin\PycharmProjects\myVScodePython\tests\ui_tests\test_MPA.py): out of date [assertion]
+      rewriting WindowsPath('C:/Users/lim.miin/PycharmProjects/myVScodePython/tests/ui_tests/test_MPA.py') [assertion]
+      early skip of rewriting module: pages [assertion]
+      early skip of rewriting module: pages.MPApage [assertion]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_MPA.py>
+            name: @py_builtins
+            obj: <module 'builtins' (built-in)>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_MPA.py>
+            name: @pytest_ar
+            obj: <module '_pytest.assertion.rewrite' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\_pytest\\assertion\\rewrite.py'>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_MPA.py>
+            name: pytest
+            obj: <module 'pytest' from 'c:\\Users\\lim.miin\\PycharmProjects\\myVScodePython\\.venv\\Lib\\site-packages\\pytest\\__init__.py'>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_MPA.py>
+            name: MPAPage
+            obj: <class 'pages.MPApage.MPAPage'>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_MPA.py>
+            name: Page
+            obj: <class 'playwright.sync_api._generated.Page'>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_MPA.py>
+            name: expect
+            obj: <playwright.sync_api.Expect object at 0x000001B8E429FCB0>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_MPA.py>
+            name: test_create_new_record
+            obj: <function test_create_new_record at 0x000001B8E620FB00>
+          pytest_generate_tests [hook]
+              metafunc: <_pytest.python.Metafunc object at 0x000001B8E62186E0>
+          finish pytest_generate_tests --> [] [hook]
+        finish pytest_pycollect_makeitem --> [<Function test_create_new_record>] [hook]
+      finish pytest_make_collect_report --> <CollectReport 'tests/ui_tests/test_MPA.py' lenresult=1 outcome='passed'> [hook]
+    genitems <Function test_create_new_record> [collection]
+      pytest_itemcollected [hook]
+          item: <Function test_create_new_record>
+      finish pytest_itemcollected --> [] [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport 'tests/ui_tests/test_MPA.py' lenresult=1 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+      pytest_collection_modifyitems [hook]
+          session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+          config: <_pytest.config.Config object at 0x000001B8E1927B60>
+          items: [<Function test_create_new_record>]
+      finish pytest_collection_modifyitems --> [] [hook]
+      pytest_collection_finish [hook]
+          session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+        pytest_report_collectionfinish [hook]
+            config: <_pytest.config.Config object at 0x000001B8E1927B60>
+            start_path: C:\Users\lim.miin\PycharmProjects\myVScodePython
+            items: [<Function test_create_new_record>]
+        finish pytest_report_collectionfinish --> [] [hook]
+      finish pytest_collection_finish --> [] [hook]
+    finish pytest_collection --> None [hook]
+    pytest_runtestloop [hook]
+        session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=1>
+      pytest_runtest_protocol [hook]
+          item: <Function test_create_new_record>
+          nextitem: None
+        pytest_runtest_logstart [hook]
+            nodeid: tests/ui_tests/test_MPA.py::test_create_new_record
+            location: ('tests\\ui_tests\\test_MPA.py', 4, 'test_create_new_record')
+        finish pytest_runtest_logstart --> [] [hook]
+        pytest_runtest_setup [hook]
+            item: <Function test_create_new_record>
+          pytest_fixture_setup [hook]
+              fixturedef: <FixtureDef argname='gbpage' scope='session' baseid='tests'>
+              request: <SubRequest 'gbpage' for <Function test_create_new_record>>
+          early skip of rewriting module: concurrent.futures.thread [assertion]
+          finish pytest_fixture_setup --> <Page url='about:blank'> [hook]
+        finish pytest_runtest_setup --> None [hook]
+        pytest_runtest_makereport [hook]
+            item: <Function test_create_new_record>
+            call: <CallInfo when='setup' result: None>
+        finish pytest_runtest_makereport --> <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='setup' outcome='passed'> [hook]
+        pytest_runtest_logreport [hook]
+            report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='setup' outcome='passed'>
+          pytest_report_teststatus [hook]
+              report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='setup' outcome='passed'>
+              config: <_pytest.config.Config object at 0x000001B8E1927B60>
+          finish pytest_report_teststatus --> ('', '', '') [hook]
+        finish pytest_runtest_logreport --> [] [hook]
+        pytest_runtest_call [hook]
+            item: <Function test_create_new_record>
+          pytest_pyfunc_call [hook]
+              pyfuncitem: <Function test_create_new_record>
+          finish pytest_pyfunc_call --> True [hook]
+        finish pytest_runtest_call --> None [hook]
+        pytest_runtest_makereport [hook]
+            item: <Function test_create_new_record>
+            call: <CallInfo when='call' result: None>
+        finish pytest_runtest_makereport --> <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='call' outcome='passed'> [hook]
+        pytest_runtest_logreport [hook]
+            report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='call' outcome='passed'>
+          pytest_report_teststatus [hook]
+              report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='call' outcome='passed'>
+              config: <_pytest.config.Config object at 0x000001B8E1927B60>
+          finish pytest_report_teststatus --> ('passed', '.', 'PASSED') [hook]
+        finish pytest_runtest_logreport --> [] [hook]
+        pytest_runtest_teardown [hook]
+            item: <Function test_create_new_record>
+            nextitem: None
+          pytest_fixture_post_finalizer [hook]
+              fixturedef: <FixtureDef argname='gbpage' scope='session' baseid='tests'>
+              request: <SubRequest 'gbpage' for <Function test_create_new_record>>
+          finish pytest_fixture_post_finalizer --> [] [hook]
+        finish pytest_runtest_teardown --> None [hook]
+        pytest_runtest_makereport [hook]
+            item: <Function test_create_new_record>
+            call: <CallInfo when='teardown' result: None>
+        finish pytest_runtest_makereport --> <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='teardown' outcome='passed'> [hook]
+        pytest_runtest_logreport [hook]
+            report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='teardown' outcome='passed'>
+          pytest_report_teststatus [hook]
+              report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='teardown' outcome='passed'>
+              config: <_pytest.config.Config object at 0x000001B8E1927B60>
+          finish pytest_report_teststatus --> ('', '', '') [hook]
+          pytest_html_duration_format [hook]
+              duration: 1.2448845999897458
+          finish pytest_html_duration_format --> [] [hook]
+          pytest_html_results_table_row [hook]
+              report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='setup' outcome='passed'>
+              cells: ['<td class="col-result">Passed</td>', '<td class="col-testId">tests/ui_tests/test_MPA.py::test_create_new_record::setup</td>', '<td class="col-duration">00:00:01</td>', '<td class="col-links"></td>']
+          finish pytest_html_results_table_row --> [] [hook]
+          pytest_html_results_table_html [hook]
+              report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='setup' outcome='passed'>
+              data: ['No log output captured.']
+          finish pytest_html_results_table_html --> [] [hook]
+          pytest_html_duration_format [hook]
+              duration: 2.7964111999608576
+          finish pytest_html_duration_format --> [] [hook]
+          pytest_html_results_table_row [hook]
+              report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='call' outcome='passed'>
+              cells: ['<td class="col-result">Passed</td>', '<td class="col-testId">tests/ui_tests/test_MPA.py::test_create_new_record</td>', '<td class="col-duration">00:00:03</td>', '<td class="col-links"></td>']
+          finish pytest_html_results_table_row --> [] [hook]
+          pytest_html_results_table_html [hook]
+              report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='call' outcome='passed'>
+              data: ['No log output captured.']
+          finish pytest_html_results_table_html --> [] [hook]
+          pytest_html_duration_format [hook]
+              duration: 0.23301759996684268
+          finish pytest_html_duration_format --> [] [hook]
+          pytest_html_results_table_row [hook]
+              report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='teardown' outcome='passed'>
+              cells: ['<td class="col-result">Passed</td>', '<td class="col-testId">tests/ui_tests/test_MPA.py::test_create_new_record::teardown</td>', '<td class="col-duration">233 ms</td>', '<td class="col-links"></td>']
+          finish pytest_html_results_table_row --> [] [hook]
+          pytest_html_results_table_html [hook]
+              report: <TestReport 'tests/ui_tests/test_MPA.py::test_create_new_record' when='teardown' outcome='passed'>
+              data: ['No log output captured.']
+          finish pytest_html_results_table_html --> [] [hook]
+        finish pytest_runtest_logreport --> [] [hook]
+        pytest_runtest_logfinish [hook]
+            nodeid: tests/ui_tests/test_MPA.py::test_create_new_record
+            location: ('tests\\ui_tests\\test_MPA.py', 4, 'test_create_new_record')
+        finish pytest_runtest_logfinish --> [] [hook]
+      finish pytest_runtest_protocol --> True [hook]
+    finish pytest_runtestloop --> True [hook]
+    pytest_sessionfinish [hook]
+        session: <Session  exitstatus=0 testsfailed=0 testscollected=1>
+        exitstatus: 0
+      pytest_html_results_summary [hook]
+          prefix: []
+          summary: []
+          postfix: []
+          session: <Session  exitstatus=0 testsfailed=0 testscollected=1>
+      finish pytest_html_results_summary --> [] [hook]
+      pytest_terminal_summary [hook]
+          terminalreporter: <_pytest.terminal.TerminalReporter object at 0x000001B8E519A120>
+          exitstatus: 0
+          config: <_pytest.config.Config object at 0x000001B8E1927B60>
+      finish pytest_terminal_summary --> [] [hook]
+    finish pytest_sessionfinish --> [] [hook]
+    pytest_unconfigure [hook]
+        config: <_pytest.config.Config object at 0x000001B8E1927B60>
+    finish pytest_unconfigure --> [] [hook]

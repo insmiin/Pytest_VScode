@@ -1,0 +1,5 @@
+'''
+since all files in playwright\.auth are added in .gitignore. 
+when push to remote, this folder playwright\.auth will Not be created as it is empty
+so i created a .gitkeep file in this folder to make sure the folder is created when push to remote
+'''

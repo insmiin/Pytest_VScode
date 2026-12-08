@@ -1,0 +1,3 @@
+some of the common error encounter on UI and how to resolve it
+1) landing page is not finish loading yet. try adding 'domcontentloaded' and 'networkidle'
+2) login has expired. has to run script to save the latest login state
